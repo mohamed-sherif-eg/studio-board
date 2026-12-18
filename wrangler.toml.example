@@ -1,0 +1,23 @@
+name = "studio-board"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "studio-board"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+
+[ai]
+binding = "AI"
+
+# Secrets, set with: wrangler secret put NAME
+#
+#   SEED_KEY              admin routes, and the first office key
+#   GROQ_KEY              model provider (any one provider is enough to start)
+#   GEMINI_KEY            model provider
+#   OPENROUTER_KEY        model provider
+#   TAVILY_KEY            optional; without it, source snippets are empty
+#   BOARD_KEY             optional; only for the /api/llm passthrough
+#
+# The publisher is not part of this build. There is no Google or LinkedIn
+# client to configure.
