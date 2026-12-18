@@ -1,6 +1,6 @@
 # Studio Board
 
-A single-file Cloudflare Worker that takes one brief in Arabic and returns one drafted deliverable. It will not hand the draft over until a second pass has either named specific problems in it or checked it line by line and found none.
+A single-file Cloudflare Worker that takes one brief in Arabic and returns one drafted deliverable. A second pass reads the draft before it reaches you: it has to either name specific problems in the text or check it line by line and find none. How far that rule actually reaches is set out below, including the cases where a draft gets through without it.
 
 I am an architectural engineering student in Alexandria, not a software engineer. I built this for my own coursework, because what I kept getting from AI was a confident first draft that missed the brief, invented a reference, or hid a weak argument behind a good sentence. Finding those faults is the work. This tool tries to do that part before the draft reaches me.
 
@@ -110,7 +110,7 @@ The schema still creates the `pub_*` and `publish_approvals` tables from an earl
 
 ## Status
 
-Working for the case I use it for: one Arabic brief, a plan I approve, a draft, a review I can read, and a file at the end. The parts I would call unfinished are the reviewer's independence from the writer, the way a clean draft can be blocked by the two-comment rule, and the absence of any real test suite.
+Working for the case I use it for: one Arabic brief, a plan I approve, a draft, a review I can read, and a file at the end. That is one person's use, by hand, on coursework. There is no benchmark and no test suite, so "working" means it has not failed me yet, not that it is reliable. The parts I would call unfinished are the reviewer's independence from the writer, the way a clean draft can be blocked by the two-comment rule, and the absence of any real test suite.
 
 ## License
 
